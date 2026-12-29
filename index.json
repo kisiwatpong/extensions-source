@@ -12,13 +12,13 @@
         "name": "Singmanga",
         "packageName": "eu.kanade.tachiyomi.extension.th.singmanga",
         "resources": {
-          "apkUrl": "https://github.com/kisiwatpong/extensions-source/releases/download/cf20e9d/tachiyomi-th.singmanga-v1.6.6.apk",
+          "apkUrl": "https://github.com/kisiwatpong/extensions-source/releases/download/5fc85e3/tachiyomi-th.singmanga-v1.6.7.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/kisiwatpong/extensions-source@main/src/th/singmanga/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/kisiwatpong/extensions-source/releases/download/cf20e9d/tachiyomi-th.singmanga-v1.6.6.jar"
+          "jarUrl": "https://github.com/kisiwatpong/extensions-source/releases/download/5fc85e3/tachiyomi-th.singmanga-v1.6.7.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106006",
-        "versionName": "1.6.6",
+        "versionCode": "106007",
+        "versionName": "1.6.7",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
