@@ -1,1 +1,34 @@
-{}
+{
+  "name": "Netsky TH",
+  "badgeLabel": "NSK",
+  "signingKey": "56a9595b70800b759692ca1653f2e82b12e5bb65033818a0b3241adc7c59f054",
+  "contact": {
+    "website": "https://github.com/kisiwatpong/extensions-source"
+  },
+  "iconUrl": "https://cdn.jsdelivr.net/gh/kisiwatpong/extensions-source@main/core/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+  "extensionList": {
+    "extensions": [
+      {
+        "name": "Singmanga",
+        "packageName": "eu.kanade.tachiyomi.extension.th.singmanga",
+        "resources": {
+          "apkUrl": "https://github.com/kisiwatpong/extensions-source/releases/download/cf20e9d/tachiyomi-th.singmanga-v1.6.6.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/kisiwatpong/extensions-source@main/src/th/singmanga/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/kisiwatpong/extensions-source/releases/download/cf20e9d/tachiyomi-th.singmanga-v1.6.6.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106006",
+        "versionName": "1.6.6",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "834994810873638550",
+            "name": "SingManga",
+            "language": "th",
+            "homeUrl": "https://www.sing-manga.com"
+          }
+        ]
+      }
+    ]
+  }
+}
